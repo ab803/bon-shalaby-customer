@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المنتجات — بن شلبي</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="nav-brand">
+      <div class="seal"><img src="img/logo.png"></div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="menu.html" class="active">المنتجات</a>
+      <a href="index.html#about">من نحن</a>
+      <a href="index.html#footer">تواصل معنا</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" data-open-cart>
+        <span>السلة</span>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="menu-toggle" aria-label="فتح القائمة">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="products" style="padding-top:60px;">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">قائمة المنتجات</span>
+      <h2>كل ما يقدمه بن شلبي</h2>
+      <p>اختر مشروبك المفضل وحدد الحجم المناسب لك.</p>
+    </div>
+    <div class="cat-filter" data-cat-filter></div>
+    <div class="product-grid" data-menu-products></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand"><strong>بن شلبي</strong></div>
+        <p>قهوة مختصة، تحميص طازج، وتجربة فاخرة في كل تفصيلة.</p>
+      </div>
+  
+      <div class="footer-col">
+        <h4>تواصل معنا</h4>
+        <li>📍 الفيوم، مصر</li>
+        <li>📞 01000000000</li>
+        <li>🕐 يومياً 9 ص – 1 ص</li>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 بن شلبي . جميع الحقوق محفوظة.</span>
+      <span>صُنع بشغف ☕</span>
+    </div>
+  </div>
+</footer>
+
+<div class="overlay"></div>
+<aside class="cart-drawer">
+  <div class="cart-head"><h3>سلة الطلبات</h3><button class="cart-close" data-close>✕</button></div>
+  <div class="cart-items"></div>
+  <div class="cart-summary">
+    <div class="summary-row total"><span>الإجمالي</span><span data-cart-total>0 ج.م</span></div>
+    <button class="btn btn-primary checkout-btn" data-checkout>إتمام الطلب</button>
+  </div>
+</aside>
+
+<div class="modal-overlay">
+  <div class="modal">
+    <h3>إتمام الطلب</h3>
+    <p class="sub">أدخل بياناتك وسنتواصل معك لتأكيد الطلب</p>
+    <div data-order-summary style="margin-bottom:22px; padding-bottom:18px; border-bottom:1px solid var(--line);"></div>
+    <form id="checkout-form">
+      <div class="form-group"><label>الاسم بالكامل</label><input type="text" name="customerName" required placeholder="مثال: أحمد محمد"></div>
+      <div class="form-group"><label>رقم الهاتف</label><input type="tel" name="phone" required pattern="[0-9]{10,15}" placeholder="01xxxxxxxxx"></div>
+      <div class="form-group">
+        <label>نوع الطلب</label>
+        <div class="radio-group">
+          <label class="radio-chip active"><input type="radio" name="deliveryType" value="delivery" checked> توصيل</label>
+          <label class="radio-chip"><input type="radio" name="deliveryType" value="pickup"> استلام من المقهى</label>
+        </div>
+      </div>
+      <div class="form-group" id="address-group"><label>العنوان</label><textarea name="address" placeholder="الحي، الشارع، رقم المبنى..."></textarea></div>
+      <div class="form-group"><label>ملاحظات (اختياري)</label><textarea name="notes" placeholder="مثال: بدون سكر"></textarea></div>
+      <button type="submit" class="btn btn-primary submit-btn">إرسال الطلب</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast-wrap"></div>
+
+<script src="js/api.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

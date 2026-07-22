@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بن شلبي قهوة مختصة بلمسة فاخرة</title>
+<meta name="description" content="بن شلبي  — تحميص طازج، وصفات مختارة بعناية، واستلام أو توصيل سريع.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="nav-brand">
+      <div class="seal"><img src="img/logo.png"></div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="menu.html">المنتجات</a>
+      <a href="index.html#about">من نحن</a>
+      <a href="index.html#footer">تواصل معنا</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" data-open-cart>
+        <span>السلة</span>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="menu-toggle" aria-label="فتح القائمة">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-content">
+    <div class="hero-eyebrow">تحميص طازج يُقدم يومياً</div>
+    <h1>كل كوب يحكي حكاية <em>بن شلبي</em></h1>
+    <p>حبوب مختارة بعناية، تحميص متقن، ووصفات ذهبية بلمسة فاخرة — من قلب المقهى إلى فنجانك.</p>
+    <div class="hero-actions">
+      <a href="menu.html" class="btn btn-primary">اطلب الآن ☕</a>
+      <a href="#about" class="btn btn-outline">تعرف علينا</a>
+    </div>
+  </div>
+</section>
+
+<div class="bean-divider"><span class="bean"></span></div>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-media">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=900&auto=format&fit=crop" alt="داخل مقهى بن شلبي">
+    </div>
+    <div class="about-text">
+      <h2>قهوة بهوية أصيلة، بمعايير عالمية</h2>
+      <p>بدأ بن شلبي كفكرة بسيطة: تقديم قهوة مختصة بروح مصرية أصيلة، من اختيار الحبوب إلى تحميصها يدوياً بعناية فائقة.</p>
+      <p>اليوم أصبح المقهى وجهة لعشاق القهوة الباحثين عن تجربة فاخرة حقيقية — سواء في الجلسة الداخلية أو عبر طلب سريع للتوصيل.</p>
+      <div class="about-stats">
+        <div><strong>+12</strong><span>مزيج قهوة مميز</span></div>
+        <div><strong>+30</strong><span>دقيقة توصيل بالمتوسط</span></div>
+        <div><strong>100%</strong><span>حبوب طازجة التحميص</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="products">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">الأكثر طلباً</span>
+      <h2>مختارات بن شلبي</h2>
+      <p>تشكيلة من أشهى المشروبات والحلويات، جاهزة للطلب في دقائق.</p>
+    </div>
+    <div class="product-grid" data-featured-products></div>
+    <div style="text-align:center; margin-top:40px;">
+      <a href="menu.html" class="btn btn-primary">عرض كل المنتجات</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand"><strong>بن شلبي</strong></div>
+        <p>قهوة مختصة، تحميص طازج، وتجربة فاخرة في كل تفصيلة.</p>
+      </div>
+     
+      <div class="footer-col">
+        <h4>تواصل معنا</h4>
+        <li>📍 الفيوم، مصر</li>
+        <li>📞 01000000000</li>
+        <li>🕐 يومياً 9 ص – 1 ص</li>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 بن شلبي . جميع الحقوق محفوظة.</span>
+      <span>صُنع بشغف ☕</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart Drawer -->
+<div class="overlay"></div>
+<aside class="cart-drawer">
+  <div class="cart-head"><h3>سلة الطلبات</h3><button class="cart-close" data-close>✕</button></div>
+  <div class="cart-items"></div>
+  <div class="cart-summary">
+    <div class="summary-row total"><span>الإجمالي</span><span data-cart-total>0 ج.م</span></div>
+    <button class="btn btn-primary checkout-btn" data-checkout>إتمام الطلب</button>
+  </div>
+</aside>
+
+<!-- Checkout Modal -->
+<div class="modal-overlay">
+  <div class="modal">
+    <h3>إتمام الطلب</h3>
+    <p class="sub">أدخل بياناتك وسنتواصل معك لتأكيد الطلب</p>
+    <div data-order-summary style="margin-bottom:22px; padding-bottom:18px; border-bottom:1px solid var(--line);"></div>
+    <form id="checkout-form">
+      <div class="form-group"><label>الاسم بالكامل</label><input type="text" name="customerName" required placeholder="مثال: أحمد محمد"></div>
+      <div class="form-group"><label>رقم الهاتف</label><input type="tel" name="phone" required pattern="[0-9]{10,15}" placeholder="01xxxxxxxxx"></div>
+      <div class="form-group">
+        <label>نوع الطلب</label>
+        <div class="radio-group">
+          <label class="radio-chip active"><input type="radio" name="deliveryType" value="delivery" checked> توصيل</label>
+          <label class="radio-chip"><input type="radio" name="deliveryType" value="pickup"> استلام من المقهى</label>
+        </div>
+      </div>
+      <div class="form-group" id="address-group"><label>العنوان</label><textarea name="address" placeholder="الحي، الشارع، رقم المبنى..."></textarea></div>
+      <div class="form-group"><label>ملاحظات (اختياري)</label><textarea name="notes" placeholder="مثال: بدون سكر"></textarea></div>
+      <button type="submit" class="btn btn-primary submit-btn">إرسال الطلب</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast-wrap"></div>
+
+<script src="js/api.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
